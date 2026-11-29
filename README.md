@@ -10,7 +10,20 @@
 [![Security](https://img.shields.io/badge/Auth-JWT%20%2B%20Spring%20Security-red.svg)](https://jwt.io/)
 
 ---
+## 🌐 Deployment Overview
 
+PayVault is deployed on Render as a distributed microservices architecture. Each service is independently hosted and accessible through its dedicated endpoint.
+
+| Service | Deployment URL |
+|---|---|
+| Eureka Service Registry | https://pay-vault-eureka.onrender.com/ |
+| API Gateway | https://pay-vault-gateway.onrender.com/ |
+| Authentication Service | https://pay-vault-auth.onrender.com/ |
+| Wallet Service | https://pay-vault-wallet.onrender.com/ |
+| Transaction Service | https://pay-vault-transaction.onrender.com/ |
+| Ledger Service | https://pay-vault-ledger.onrender.com/ |
+
+---
 ## Architecture Overview
 
 ![PayVault Architecture](docs/assets/architecture.png)
